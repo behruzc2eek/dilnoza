@@ -1,0 +1,119 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  margin: 0;
+}
+
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 330px;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.main-logo {
+  height: 25px;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.language {
+  color: #e95420;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.offerta {
+  color: #e95420;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.login-box {
+  max-width: 400px;
+  margin: 60px auto;
+  background: #fff;
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  text-align: center;
+}
+
+.box-logo {
+  height: 25px;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-size: 22px;
+  color: #0a0a4d;
+  margin-bottom: 20px;
+}
+
+.role-switch {
+  display: flex;
+  background: #f0f0f0;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.role-switch button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: transparent;
+  font-size: 16px;
+  cursor: pointer;
+  color: #555;
+}
+
+.role-switch .active {
+  background: #fff;
+  color: black;
+  font-weight: bold;
+}
+
+form input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+.password-wrapper {
+  position: relative;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 12px;
+  top: 16px;
+  cursor: pointer;
+}
+
+.qr-text {
+  color: #888;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.submit-btn {
+  background: #ffa07a;
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  width: 100%;
+  border-radius: 10px;
+  cursor: pointer;
+}
